@@ -6,7 +6,7 @@ Goal: A public website with no server to build, patch or pay for (A model known 
 
 **Live site:** [stlab01jrugge.z13.web.core.windows.net](https://stlab01jrugge.z13.web.core.windows.net/) - Note i destroy this after a build to save on cost.
 
-#Service Description
+# Service Description
 Blob Storage is Azure's file storage service. 
 It scales to petabytes, there are no servers to manage, and you pay only for what you use.
 
