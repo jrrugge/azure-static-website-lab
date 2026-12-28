@@ -6,10 +6,11 @@ Goal: A public website with no server to build, patch or pay for (A model known 
 
 **Live site:** [stlab01jrugge.z13.web.core.windows.net](https://stlab01jrugge.z13.web.core.windows.net/) - Note i destroy this after a build to save on cost.
 
-# Business Use Case
+#Service Description
 Blob Storage is Azure's file storage service. 
 It scales to petabytes, there are no servers to manage, and you pay only for what you use.
 
+# Business Use Case
 Take an online shop for example. It could serve its product photos from Blob Storage, back up its order database there every night, and move old invoices to cheaper archive storage. Companies also use it for logs, and for the data behind reporting and AI.
 
 In this lab, I use it to host a static website.
