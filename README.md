@@ -5,7 +5,7 @@ Goal: A public website with no server to build, patch or pay for (A model known 
 # Video Walkthrough
 Watch the video recording here: (https://www.loom.com/share/94f784cf94b944a6a50c969b9dfc3545)
 
-**Time:** 10-15 minutes | **Cost:** under $0.01 | **Built with:** Azure portal, Blob Storage, HTML
+**Time:** 6 minutes | **Cost:** under $0.01 p/m | **Built with:** Azure portal, Blob Storage, HTML
 
 **Live site:** [stlab01jrugge.z13.web.core.windows.net](https://stlab01jrugge.z13.web.core.windows.net/) - Note i destroy this after a build to save on cost.
 
