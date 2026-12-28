@@ -11,7 +11,7 @@ Blob Storage is Azure's file storage service. It scales to petabytes, there are 
 
 Take an online shop for example. It could serve its product photos from Blob Storage, back up its order database there every night, and move old invoices to cheaper archive storage. Companies also use it for logs, and for the data behind reporting and AI.
 
-In this lab, I use it to host a static website."
+In this lab, I use it to host a static website.
 
 ---
 
