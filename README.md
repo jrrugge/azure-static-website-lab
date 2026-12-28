@@ -1,6 +1,6 @@
 # Static website on Azure Blob Storage
 
-A public website with no server to build, patch or pay for (A model known as PaaS). Azure Storage holds the files and serves them over HTTPS.
+Goal: A public website with no server to build, patch or pay for (A model known as PaaS). Azure Storage holds the files and serves them over HTTPS.
 
 **Time:** 10-15 minutes | **Cost:** under $0.01 | **Built with:** Azure portal, Blob Storage, HTML
 
