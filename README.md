@@ -1,10 +1,17 @@
 # Static website on Azure Blob Storage
 
-A public website with no server to build, patch or pay for. Azure Storage holds the files and serves them over HTTPS.
+A public website with no server to build, patch or pay for (A model known as PaaS). Azure Storage holds the files and serves them over HTTPS.
 
 **Time:** 30 minutes | **Cost:** under $0.01 | **Built with:** Azure portal, Blob Storage, HTML
 
-**Live site:** [stlab01jrugge.z13.web.core.windows.net](https://stlab01jrugge.z13.web.core.windows.net/)
+**Live site:** [stlab01jrugge.z13.web.core.windows.net](https://stlab01jrugge.z13.web.core.windows.net/) - Note i destroy this after a build to save on cost.
+
+# Business Case Use & Resource Description
+Blob Storage is Azure's file storage service. It scales to petabytes, there are no servers to manage, and you pay only for what you use.
+
+Take an online shop for example. It could serve its product photos from Blob Storage, back up its order database there every night, and move old invoices to cheaper archive storage. Companies also use it for logs, and for the data behind reporting and AI.
+
+In this lab, I use it to host a static website."
 
 ---
 
@@ -43,7 +50,7 @@ There is no server, so nothing is billed by the hour. You pay only for what the 
 ## Before you start
 
 - An active Azure subscription (the free tier is fine)
-- A text editor
+- A text editor e.g. vscode (recommended) or Notepad
 
 | Setting | Value |
 | --- | --- |
@@ -112,4 +119,4 @@ Go to **Resource groups** → `rg-lab01-jrstaticwebsite` → **Delete resource g
 
 ---
 
-*Based on "Lab 01: Hosting Your First Static Website in Azure" by Jhante Charles.*
+*Based on "Lab 01: Hosting Your First Static Website in Azure"
