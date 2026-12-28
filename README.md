@@ -3,7 +3,7 @@
 Goal: A public website with no server to build, patch or pay for (A model known as PaaS). Azure blob Storage holds the files and serves them over HTTPS.
 
 # Video Walkthrough
-Watch the video recording here: (https://www.loom.com/share/94f784cf94b944a6a50c969b9dfc3545)
+Watch the video recording [here](https://www.loom.com/share/94f784cf94b944a6a50c969b9dfc3545)
 
 **Time:** 6 minutes | **Cost:** under $0.01 p/m | **Built with:** Azure portal, Blob Storage, HTML
 
