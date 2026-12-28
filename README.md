@@ -7,7 +7,7 @@ Watch the video recording [here](https://www.loom.com/share/94f784cf94b944a6a50c
 
 **Time:** 6 minutes | **Cost:** under $0.01 p/m | **Built with:** Azure portal, Blob Storage, HTML
 
-**Live site:** [stlab01jrugge.z13.web.core.windows.net](https://stlab01jrugge.z13.web.core.windows.net/) - Note i destroy this after a build to save on cost.
+**Live site:** [Link](https://stlab01jrugge.z13.web.core.windows.net/) - Note i destroy this after a build to save on cost.
 
 # Service Description
 Blob Storage is Azure's file storage service. 
