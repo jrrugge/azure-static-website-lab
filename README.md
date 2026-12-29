@@ -1,19 +1,21 @@
 # Static website on Azure Blob Storage
 
-Goal: A public website with no server to build, patch or pay for (A model known as PaaS). Azure blob Storage holds the files and serves them over HTTPS.
+**Goal:** a public website with no server to build, patch or pay for (a model known as PaaS). Azure Blob Storage holds the files and serves them over HTTPS.
 
-# Video Walkthrough
+## Video walkthrough
+
 Watch the video recording [here](https://www.loom.com/share/94f784cf94b944a6a50c969b9dfc3545)
 
-**Time:** 6 minutes | **Cost:** under $0.01 p/m | **Built with:** Azure portal, Blob Storage, HTML
+**Time:** 6 minutes | **Cost:** under $0.01 a month | **Built with:** Azure portal, Blob Storage, HTML
 
-**Live site:** [Link](https://stlab01jrugge.z13.web.core.windows.net/) - Note i destroy this after a build to save on cost.
+**Live site:** [Link](https://stlab01jrugge.z13.web.core.windows.net/) (I remove the site between builds, so this link may be offline.)
 
-# Service Description
-Blob Storage is Azure's file storage service. 
-It scales to petabytes, there are no servers to manage, and you pay only for what you use.
+## Service description
 
-# Business Use Case
+Blob Storage is Azure's file storage service. It scales to petabytes, there are no servers to manage, and you pay only for what you use.
+
+## Business use case
+
 Take an online shop for example. It could serve its product photos from Blob Storage, back up its order database there every night, and move old invoices to cheaper archive storage. Companies also use it for logs, and for the data behind reporting and AI.
 
 In this lab, I use it to host a static website.
@@ -22,13 +24,15 @@ In this lab, I use it to host a static website.
 
 ## Architecture
 
-![A visitor opens the static website endpoint, which reads index.html from the $web container in an Azure storage account](images/architecture.png)
+![Azure hierarchy: a subscription contains a resource group, which contains a storage account with the static website endpoint and the $web container holding index.html and 404.html](images/architecture.png)
 
 | Piece | What it does |
 | --- | --- |
+| Subscription | The top level here: where the lab is billed and access is managed |
 | Resource group | Holds everything in the lab, so one delete removes it all |
 | Storage account | Stores the files and provides the public web address |
 | `$web` container | The folder Azure serves the website from |
+| Blobs | The files themselves: `index.html` and `404.html` |
 
 **Why Blob Storage?** The page is the same for every visitor, so it needs no server. Azure runs the platform, and I only manage the content.
 
@@ -55,7 +59,7 @@ There is no server, so nothing is billed by the hour. You pay only for what the 
 ## Before you start
 
 - An active Azure subscription (the free tier is fine)
-- A text editor e.g. vscode (recommended) or Notepad
+- A text editor such as VS Code (recommended) or Notepad
 
 | Setting | Value |
 | --- | --- |
@@ -88,7 +92,7 @@ There is no server, so nothing is billed by the hour. You pay only for what the 
 
 | Test | Expect |
 | --- | --- |
-| Open the primary endpoint | "Hello from the Cloud!" |
+| Open the primary endpoint | "Hello from the Cloud!", with "Static website on Azure Blob Storage" on the browser tab |
 | Add `/missing` to the end of the address | "Page not found" |
 
 The home page, live on its public Azure address:
@@ -124,4 +128,4 @@ Go to **Resource groups** → `rg-lab01-jrstaticwebsite` → **Delete resource g
 
 ---
 
-*Based on "Lab 01: Hosting Your First Static Website in Azure"
+*Based on "Lab 01: Hosting Your First Static Website in Azure" by Jhante Charles.*
