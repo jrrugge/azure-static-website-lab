@@ -128,4 +128,4 @@ Go to **Resource groups** → `rg-lab01-jrstaticwebsite` → **Delete resource g
 
 ---
 
-*Based on "Lab 01: Hosting Your First Static Website in Azure" by Jhante Charles.*
+*Based on "Lab 01: Hosting Static Website in Azure" 
